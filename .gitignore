@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+data/raw/
+data/processed/*.duckdb
+
+outputs/figures/
+outputs/tables/
+
+*.pkl
+*.joblib
+.env
